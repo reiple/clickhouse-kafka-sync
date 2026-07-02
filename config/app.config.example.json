@@ -1,0 +1,23 @@
+{
+  "clickhouse": {
+    "url": "http://localhost:8123",
+    "username": "default",
+    "password": "",
+    "database": "default",
+    "cluster": "company_cluster"
+  },
+  "kafkaClusters": [
+    {
+      "id": "kafka_1",
+      "name": "Kafka Cluster 1",
+      "brokers": ["localhost:9092"],
+      "clientId": "clickhouse-kafka-sync"
+    }
+  ],
+  "defaults": {
+    "kafkaFormat": "JSONEachRow",
+    "numConsumers": 4,
+    "threadPerConsumer": 1,
+    "tablePrefix": "events"
+  }
+}

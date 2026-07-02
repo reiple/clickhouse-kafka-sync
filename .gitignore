@@ -1,0 +1,7 @@
+node_modules/
+dist/
+data/
+*.log
+app-screenshot.png
+.superpowers/
+config/app.config.json
