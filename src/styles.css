@@ -37,7 +37,7 @@ body {
 .workspace {
   min-height: 0;
   display: grid;
-  grid-template-columns: 260px minmax(420px, 1fr) minmax(360px, 42vw);
+  grid-template-columns: 260px minmax(360px, 1fr) minmax(320px, 38vw);
   gap: 16px;
 }
 
@@ -192,7 +192,7 @@ pre {
   width: min(100%, 520px);
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1320px) {
   .workspace {
     grid-template-columns: 220px 1fr;
   }
